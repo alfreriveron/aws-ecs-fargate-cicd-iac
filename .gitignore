@@ -1,0 +1,15 @@
+# Build & CI/CD artifacts
+imagedefinitions.json
+
+# Environment & local secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
